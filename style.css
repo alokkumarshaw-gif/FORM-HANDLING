@@ -1,0 +1,122 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Poppins, sans-serif;
+}
+
+body{
+  /* background: #7b859a; */
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 50px;
+  min-height: 100vh;
+}
+
+.container{
+  width: 380px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  padding-right: 40px;
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.row1{
+    display: flex;
+    gap: 35px;
+}
+
+.row2{
+    display: flex;
+    gap: 35px;
+}
+
+.row3{
+    display: flex;
+    gap: 35px;
+}
+
+.row4{
+    display: flex;
+    gap: 35px;
+}
+
+.inputBox{
+  margin-bottom: 15px;
+}
+
+label{
+  font-weight: 600;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between radio & text */
+  margin-bottom: 6px;
+}
+
+input{
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #e6eefc;
+  border-radius: 6px;
+  transition: .3s;
+}
+
+select{
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  transition: .3s;
+}
+
+.selector{
+  margin-bottom: 15px;
+}
+
+input:focus{
+  border: 5px #4a72ff;
+}
+
+.error{
+  color: red;
+  font-size: 12px;
+}
+
+button{
+  width: 100%;
+  padding: 10px;
+  background: #4a72ff;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: .3s;
+}
+
+button.active{
+  opacity: 1;
+}
+
+#successBox{
+  display: none;
+  margin-top: 20px;
+  background: #4a72ff;
+  color: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
